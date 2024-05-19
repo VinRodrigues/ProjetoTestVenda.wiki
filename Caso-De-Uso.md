@@ -17,7 +17,7 @@
 | **Pontos de Inclusão**|N/D|
 | **Pontos de Extensão**|N/D |
 ***
-### Fluxo Principal
+**Fluxo Principal**
 ```
 1. O funcionário acessa o módulo de cadastro de clientes na interface gráfica.
 2. O funcionário informa os dados do cliente: nome, endereço, telefone, e-mail, CPF, RG, data de nascimento, sexo, etc.
@@ -25,11 +25,11 @@
 4. Se os dados forem válidos, o sistema armazena as informações do cliente no banco de dados.
 5. O sistema exibe uma mensagem de sucesso informando que o cliente foi cadastrado com sucesso.
 ```
-### Fluxo Alternativo
+**Fluxo Alternativo**
 ```
 
 ```
-### Fluxo de Exceção
+**Fluxo de Exceção**
 ```
 
 ```
