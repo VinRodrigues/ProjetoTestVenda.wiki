@@ -1,5 +1,7 @@
 **Menu**
 * [Home][home]
+* [Descrição][desq]
+* [Equipe][eq]
 
 **Diagramas**
 * [Caso de Uso][casodeuso]
@@ -23,3 +25,5 @@
 [u3]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/2.-Especifica%C3%A7%C3%A3o-Casos-de-Uso
 [u4]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/2.-Especifica%C3%A7%C3%A3o-Casos-de-Uso
 [u5]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/2.-Especifica%C3%A7%C3%A3o-Casos-de-Uso
+[eq]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Equipe
+[desq]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Descri%C3%A7%C3%A3o
