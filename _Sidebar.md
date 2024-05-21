@@ -9,8 +9,8 @@
 * [Entidade Relacionamento][entidade]
 
 **Especificação Casos de Uso**
-*  [Especificação | UC001 - Casdastrar Cliente][u1]
-*  [Especificação | UC002 - Casdastrar Produto][u2]
+*  [Especificação | UC001 - Cadastrar Cliente][u1]
+*  [Especificação | UC002 - Cadastrar Produto][u2]
 *  [Especificação | UC003 - Efetuar Venda][u3]
 *  [Especificação | UC004 - Emissão de Relátorio][u4]
 *  [Especificação | UC005 - Autênticação][u5]
