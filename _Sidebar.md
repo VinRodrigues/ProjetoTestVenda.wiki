@@ -1,12 +1,12 @@
 # MENU
 * [Home][home]
 * [Caso de Uso][casodeuso]
-* Especificação Casos de Uso
-* [UC001 - Casdastrar Cliente][u1]
-* [UC002 - Casdastrar Produto][u2]
-* [UC003 - Efetuar Venda][u3]
-* [UC004 - Emissão de Relátorio][u4]
-* [UC005 - Autênticação][u5]
+- Especificação Casos de Uso
+* -  [UC001 - Casdastrar Cliente][u1]
+* -  [UC002 - Casdastrar Produto][u2]
+* -  [UC003 - Efetuar Venda][u3]
+* -  [UC004 - Emissão de Relátorio][u4]
+* -  [UC005 - Autênticação][u5]
 * [Diagrama de Dominio][dominio]
 * [Entidade Relacionamento][entidade]
 
