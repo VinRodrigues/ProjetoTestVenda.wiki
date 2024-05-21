@@ -1,4 +1,4 @@
-# Projeto de Teste de Software
+# Projeto de Vendas
 ***
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/f9fe9f67-08cb-49fa-9015-83ace8b2111c)
 
