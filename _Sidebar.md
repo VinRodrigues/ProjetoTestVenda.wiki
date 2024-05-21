@@ -14,7 +14,7 @@
 *  [Especificação | UC005 - Autênticação][u5]
 
 
-[home]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/0.-Plataforma-de-Vendas
+[home]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki
 [casodeuso]: https://github.com/VinRodrigues/ProjetoTestVenda/wiki/1.-Caso-De-Uso
 [dominio]: https://github.com/VinRodrigues/ProjetoTestVenda/wiki/3.-Diagrama-de-Dom%C3%ADnio
 [entidade]: https://github.com/VinRodrigues/ProjetoTestVenda/wiki/4.-Entidade-Relacionamento
