@@ -1,14 +1,18 @@
-# MENU
+**Menu**
 * [Home][home]
+
+**Diagramas**
 * [Caso de Uso][casodeuso]
-## Especificação Casos de Uso
-*  [UC001 - Casdastrar Cliente][u1]
-*  [UC002 - Casdastrar Produto][u2]
-*  [UC003 - Efetuar Venda][u3]
-*  [UC004 - Emissão de Relátorio][u4]
-*  [UC005 - Autênticação][u5]
 * [Diagrama de Dominio][dominio]
 * [Entidade Relacionamento][entidade]
+
+**Especificação Casos de Uso**
+*  [Especificação | UC001 - Casdastrar Cliente][u1]
+*  [Especificação | UC002 - Casdastrar Produto][u2]
+*  [Especificação | UC003 - Efetuar Venda][u3]
+*  [Especificação | UC004 - Emissão de Relátorio][u4]
+*  [Especificação | UC005 - Autênticação][u5]
+
 
 [home]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/0.-Plataforma-de-Vendas
 [casodeuso]: https://github.com/VinRodrigues/ProjetoTestVenda/wiki/1.-Caso-De-Uso
