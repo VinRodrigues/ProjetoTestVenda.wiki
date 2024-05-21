@@ -15,6 +15,7 @@
 *  [Especificação | UC004 - Emissão de Relátorio][u4]
 *  [Especificação | UC005 - Autênticação][u5]
 
+**Teste Caso de Uso**
 
 [home]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki
 [casodeuso]: https://github.com/VinRodrigues/ProjetoTestVenda/wiki/1.-Caso-De-Uso
