@@ -22,6 +22,11 @@
 ```
 **Fluxo Alternativo**
 ```
+
+
+```
+**Fluxo de Exceção**
+```
 4b. Usuario não encontrado
 4b1. O sistema não encontra o usuario.
 4b2. O sistema pede para entrar com um usuario valido.
@@ -31,9 +36,4 @@
 4c2. O sistema pede para entrar com a senha novamente.
 4c3. O funcionario insere a senha novamente.
 4c4. Volta para o fluxo principal.
-
-```
-**Fluxo de Exceção**
-```
--
 ```
