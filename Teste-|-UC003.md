@@ -6,10 +6,10 @@
 
 
 ## Tabela de Decisão ##
-| Cenário|Nome | CPF | Data | Pos-Condição|
-| --- | --- |---|---|---|
-| 1|Valido | Valido | Valido | Pos-Condição|
-| 2|Invalido | Valido | Valido | Error: tipo invalido"nome"|
+| Cenário|Produto | Estoque Disponivel | Valor | Quantidade Correta|Pos-Condição|
+| --- | --- |---|---|---|---|
+| 1|Valido | Valido | Valido | Valido|Pagina de Produtos Vendidos|
+| 2|Valido | Invalido | Valido | Invalido|Erro "quantidade">"estoque"|
 
 ## Teste dos Fluxos ## 
 ****Fluxo Principal****
