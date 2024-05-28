@@ -21,9 +21,8 @@
 | **Obejtos de Teste**| Operações referentes ao cadastramento de clientes no sistema|
 | **Caso de Teste**|Teste de cadastro de um cliente|
 | **Pre-Condição**|Informações do usuário para entrar no sistema. |
-| **Procedimento**|O operador deve estar autenticado no sistema; O cliente a ser cadastrado ainda não deve estar cadastrado no sistema. |
-| **Pós-Condição**|O cliente é cadastrado no sistema e suas informações estão disponíveis para consulta e edição. |
-| **Resuldado Esperado**|UC005|
+| **Procedimento**|1.O operador entra na seção de cadastrar cliente; 2. O operador insere as informações do corretas do cliente; 3. Operador salva as informações inseridas.|
+| **Resuldado Esperado**|O sistema deve ter registrado o cliente com as informações corretas.|
 
 ****Fluxo de Exceção****
 
@@ -31,9 +30,8 @@
 | --- | --- |
 | **Numero**|002 |
 | **Criticalidade**|Media |
-| **Obejtos de Teste**| Este caso de uso permite que os operadores cadastrem novos clientes no sistema, armazenando suas informações de contato e dados pessoais.|
-| **Caso de Teste**|Médio |
-| **Pre-Condição**|N/D |
-| **Procedimento**|O operador deve estar autenticado no sistema; O cliente a ser cadastrado ainda não deve estar cadastrado no sistema. |
-| **Pós-Condição**|O cliente é cadastrado no sistema e suas informações estão disponíveis para consulta e edição. |
-| **Resuldado Esperado**|UC005|
+| **Obejtos de Teste**| Operações referentes ao cadastramento de clientes no sistema|
+| **Caso de Teste**|Teste de cadastro de um cliente com nome já existente|
+| **Pre-Condição**|Informações do usuário para entrar no sistema. |
+| **Procedimento**|1.O operador entra na seção de cadastrar cliente; 2. O operador insere as informações do invalidas do cliente; 3. Operador salva as informações inseridas.|
+| **Resuldado Esperado**|O sistema deve solicitar uma entrada de um nome válido e interromper a função.|
