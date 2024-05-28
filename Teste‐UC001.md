@@ -2,7 +2,7 @@
 | Cenário|1 | 2 |
 | --- | --- |---|
 | 1|Fluxo Principal | | 
-| 2|Fluxo Principal| Fluxo Alternativo | 
+| 2|Fluxo Principal| Fluxo de Exceção | 
 
 
 ## Tabela de Decisão ##
