@@ -36,5 +36,5 @@
 [TU1]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste%E2%80%90UC001
 [TU2]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste%E2%80%90UC001
 [TU3]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste-%7C-UC0003
-[TU4]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste%E2%80%90UC001
+[TU4]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste-%7C-UC004
 [TU5]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste%E2%80%90UC001
