@@ -1,4 +1,4 @@
-### _UCU002 – *Cadastrar Produto*_
+### _UC002 – *Cadastrar Produto*_
 
 | Identificador|UCU002 |
 | --- | --- |
