@@ -31,9 +31,9 @@
 ```
 **Fluxo de Exceção**
 ```
-6b. Estoque não disponivel
-6b1. A quantidade inserida é maior do que a disponivel no estoque.
-6b2. Sistema informa que está sem estque.
-6b3. O operador cancela a venda.
+5b. Estoque não disponivel
+5b1. A quantidade inserida é maior do que a disponivel no estoque.
+5b2. Sistema informa que está sem estque.
+5b3. O operador cancela a venda.
 
 ```
