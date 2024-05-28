@@ -17,21 +17,21 @@
 | Tipo|Informação |
 | --- | --- |
 | **Numero**|001 |
-| **Criticalidade**|Media |
-| **Objetos de Teste**| Operações referentes ao cadastramento de clientes no sistema|
-| **Caso de Teste**|Teste de cadastro de um cliente|
-| **Pre-Condição**|Informações do usuário para entrar no sistema. |
-| **Procedimento**|1.O operador entra na seção de cadastrar cliente; 2. O operador insere as informações do corretas do cliente; 3. Operador salva as informações inseridas.|
-| **Resultado Esperado**|O sistema deve ter registrado o cliente com as informações corretas.|
+| **Criticalidade**|Alta|
+| **Objetos de Teste**| Operações referentes a geração de relatórios de dados relevantes |
+| **Caso de Teste**|Teste de geração de relatório|
+| **Pre-Condição**|Operador autenticado no sistema |
+| **Procedimento**|1.O operador entra na seção de geração de relatórios; 2. O operador define os filtros e parâmetros (atualizar com os parâmetros que a gente usar); 3. Operador visualiza o relatório na tela|
+| **Resultado Esperado**|O sistema deve ter gerado e mostrado o relatório com os filtros e parâmetros definidos corretamente.|
 
 ****Fluxo de Exceção****
 
 | Tipo|Informação |
 | --- | --- |
 | **Numero**|002 |
-| **Criticalidade**|Media |
-| **Objetos de Teste**| Operações referentes ao cadastramento de clientes no sistema|
-| **Caso de Teste**|Teste de cadastro de um cliente com nome já existente|
-| **Pre-Condição**|Informações do usuário para entrar no sistema. |
-| **Procedimento**|1.O operador entra na seção de cadastrar cliente; 2. O operador insere as informações do invalidas do cliente; 3. Operador salva as informações inseridas.|
-| **Resultado Esperado**|O sistema deve solicitar uma entrada de um nome válido e interromper a função.|
+| **Criticalidade**|Alta|
+| **Objetos de Teste**| Operações referentes a geração de relatórios de dados relevantes |
+| **Caso de Teste**|Operador não autorizado|
+| **Pre-Condição**|Operador autenticado no sistema |
+| **Procedimento**|1.O operador que não possui autorização necessária acessa o sistema; 2. O operador tenta gerar um relatório.|
+| **Resultado Esperado**|O sistema deve emitir uma mensagem de erro "Acesso não autorizado".|
