@@ -9,7 +9,7 @@
 ## Tabela de Decisão ##
 | Cenário|Login| Senha| Pos-Condição|
 | --- | --- |---|---|
-| 1|Valido | Valido |  Pos-Condição|
+| 1|Valido | Valido |  |
 | 2|Valido| Invalido|  Error: tipo invalido"senha"|
 | 3|Invalido | Valido |  Error: tipo invalido"login"|
 
