@@ -20,18 +20,18 @@
 | **Criticalidade**|Alta |
 | **Objetos de Teste**| Operações referentes ao Venda para clientes no sistema|
 | **Caso de Teste**|Teste de Venda de um produto para um cliente selecionado|
-| **Pre-Condição**|Informações do usuário para entrar no sistema. |
-| **Procedimento**|1.O operador entra na seção de cadastrar cliente; 2. O operador insere as informações do corretas do cliente; 3. Operador salva as informações inseridas.|
-| **Resultado Esperado**|O sistema deve ter registrado o cliente com as informações corretas.|
+| **Pre-Condição**|Operador autenticado, cliente cadastrado, produtos cadastrados e com estoque disponível. |
+| **Procedimento**| 1. Acessar interface de venda; 2. selecionar cliente; 3. selecionar produtos e quantidades; 4. verificar estoque; 5. calcular valor total; 6. registrar venda; 7. atualizar estoque; 8. exibir mensagem de sucesso.|
+| **Resultado Esperado**|A venda é registrada no sistema e o estoque dos produtos vendidos é atualizado.|
 
 ****Fluxo de Exceção****
 
 | Tipo|Informação |
 | --- | --- |
 | **Numero**|002 |
-| **Criticalidade**|Media |
-| **Objetos de Teste**| Operações referentes ao cadastramento de clientes no sistema|
-| **Caso de Teste**|Teste de cadastro de um cliente com nome já existente|
-| **Pre-Condição**|Informações do usuário para entrar no sistema. |
-| **Procedimento**|1.O operador entra na seção de cadastrar cliente; 2. O operador insere as informações do invalidas do cliente; 3. Operador salva as informações inseridas.|
-| **Resultado Esperado**|O sistema deve solicitar uma entrada de um nome válido e interromper a função.|
+| **Criticalidade**|Alta |
+| **Objetos de Teste**| Operações referentes ao Venda para clientes no sistema|
+| **Caso de Teste**|Teste de Venda de um produto sem estoque para um cliente selecionado|
+| **Pre-Condição**|Operador autenticado, cliente cadastrado, produtos cadastrados e com estoque insuficiente. |
+| **Procedimento**| 1. Acessar interface de venda; 2. selecionar cliente; 3. selecionar produtos e quantidades com estoque insuficiente; 4.verificar estoque.|
+| **Resultado Esperado**|O sistema informa que a quantidade inserida é maior do que a disponível no estoque, o operador cancela a venda.|
