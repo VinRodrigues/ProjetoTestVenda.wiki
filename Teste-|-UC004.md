@@ -7,7 +7,7 @@
 
 ## Tabela de Decisão ##
 | Cenário|Login| Privilégio| Pos-Condição|
-| --- | --- |---|---|---|
+| --- | --- |---|---|
 | 1|Valido | Valido | |
 | 2|Valido| Inválido| error:"Acesso não autorizado"| |
 
