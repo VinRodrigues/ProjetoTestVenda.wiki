@@ -16,6 +16,7 @@
 *  [Especificação | UC005 - Autênticação][u5]
 
 **Teste Caso de Uso**
+*  [Teste | UC001 - Cadastrar Cliente][TU1]
 
 [home]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki
 [casodeuso]: https://github.com/VinRodrigues/ProjetoTestVenda/wiki/1.-Caso-De-Uso
@@ -28,3 +29,4 @@
 [u5]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UCU005-%E2%80%93-Autentica%C3%A7%C3%A3o
 [eq]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Equipe
 [desq]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Descri%C3%A7%C3%A3o
+[TU1]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste%E2%80%90UC001
