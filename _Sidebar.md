@@ -17,7 +17,10 @@
 
 **Teste Caso de Uso**
 *  [Teste | UC001 - Cadastrar Cliente][TU1]
+*  [Teste | UC002 - Cadastrar Produto][TU2]
 *  [Teste | UC003 - Efetuar Venda][TU3]
+*  [Teste | UC004 - Emissão de Relátorio][TU4]
+*  [Teste | UC005 - Autênticação][TU5]
 
 [home]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki
 [casodeuso]: https://github.com/VinRodrigues/ProjetoTestVenda/wiki/1.-Caso-De-Uso
@@ -31,4 +34,7 @@
 [eq]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Equipe
 [desq]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Descri%C3%A7%C3%A3o
 [TU1]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste%E2%80%90UC001
-[TU3]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste-%7C-UC0003
+[TU2]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste%E2%80%90UC001
+[TU3]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste%E2%80%90UC001
+[TU4]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste%E2%80%90UC001
+[TU5]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste%E2%80%90UC001
