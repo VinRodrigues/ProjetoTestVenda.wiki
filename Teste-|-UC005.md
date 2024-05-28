@@ -2,7 +2,8 @@
 | Cenário|1 | 2 | 3 |
 | --- | --- |---|---|
 | 1|Fluxo Principal | | |
-| 2|Fluxo Principal| Fluxo Alternativo A | Fluxo Alternativo B|
+| 2|Fluxo Alternativo A| | |
+| 3|Fluxo Alternativo B| | |
 
 
 ## Tabela de Decisão ##
