@@ -9,7 +9,7 @@
 | Cenário|Login| Privilégio| Pos-Condição|
 | --- | --- |---|---|---|
 | 1|Valido | Valido | |
-| 2|Valido| Inválido| error:"Acesso não autorizado"|
+| 2|Valido| Inválido| error:"Acesso não autorizado"| |
 
 ## Teste dos Fluxos ## 
 ****Fluxo Principal****
