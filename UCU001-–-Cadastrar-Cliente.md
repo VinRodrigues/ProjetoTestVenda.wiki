@@ -22,13 +22,13 @@
 ```
 **Fluxo Alternativo**
 ```
-3b. Cliente ja Cadastrado
-3b1. O sistema exibe uma mensagem informando que o cliente já está cadastrado no sistema.
-3b2. O operador cancela o cadastro do novo cliente.
-3b3. Operador retorna à tela inicial.
+-
 
 ```
 **Fluxo de Exceção**
 ```
--
+3b. Cliente ja Cadastrado
+3b1. O sistema exibe uma mensagem informando que o cliente já está cadastrado no sistema.
+3b2. O operador cancela o cadastro do novo cliente.
+3b3. Operador retorna à tela inicial.
 ```
