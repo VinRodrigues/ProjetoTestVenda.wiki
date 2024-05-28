@@ -30,7 +30,7 @@
 | --- | --- |
 | **Numero**|002 |
 | **Criticalidade**|Alta|
-| **Objetos de Teste**| Operações referentes a geração de relatórios de dados relevantes |
+| **Objetos de Teste**| Operações referentes a autorização para geração de relatórios de dados relevantes |
 | **Caso de Teste**|Operador não autorizado|
 | **Pre-Condição**|Operador autenticado no sistema |
 | **Procedimento**|1.O operador que não possui autorização necessária acessa o sistema; 2. O operador tenta gerar um relatório.|
