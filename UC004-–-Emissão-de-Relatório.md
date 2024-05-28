@@ -1,4 +1,4 @@
-### _UCU004 – *Emissão de Relatório*_
+### _UC004 – *Emissão de Relatório*_
 
 | Identificador|UCU004 |
 | --- | --- |
