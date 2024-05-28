@@ -6,10 +6,10 @@
 
 
 ## Tabela de Decisão ##
-| Cenário|Nome | CPF | Data | Pos-Condição|
+| Cenário|Login| Privilégio| Pos-Condição|
 | --- | --- |---|---|---|
-| 1|Valido | Valido | Valido | Pos-Condição|
-| 2|Invalido | Valido | Valido | Error: tipo invalido"nome"|
+| 1|Valido | Valido | |
+| 2|Valido| Inválido| error:"Acesso não autorizado"|
 
 ## Teste dos Fluxos ## 
 ****Fluxo Principal****
