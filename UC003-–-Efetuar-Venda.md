@@ -1,4 +1,4 @@
-### _UCU003 – *Efetuar Venda*_
+### _UC003 – *Efetuar Venda*_
 
 | Identificador|UCU003 |
 | --- | --- |
