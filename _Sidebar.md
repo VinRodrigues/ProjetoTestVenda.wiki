@@ -27,7 +27,7 @@
 [dominio]: https://github.com/VinRodrigues/ProjetoTestVenda/wiki/3.-Diagrama-de-Dom%C3%ADnio
 [entidade]: https://github.com/VinRodrigues/ProjetoTestVenda/wiki/4.-Entidade-Relacionamento
 [u1]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UCU001-%E2%80%93-Cadastrar-Cliente
-[u2]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UCU002-%E2%80%93-Cadastrar-Produto
+[u2]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UC002-%E2%80%93-Cadastrar-Produto
 [u3]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UCU003-%E2%80%93-Efetuar-Venda
 [u4]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UCU004-%E2%80%93-Emiss%C3%A3o-de-Relat%C3%B3rio
 [u5]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UCU005-%E2%80%93-Autentica%C3%A7%C3%A3o
