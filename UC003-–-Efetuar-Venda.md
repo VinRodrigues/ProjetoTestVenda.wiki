@@ -29,14 +29,15 @@
 ```
 **Fluxo Alternativo**
 ```
-6b. Estoque não disponivel
-6b1. A quantidade inserida é maior do que a disponivel no estoque.
-6b2. Sistema informa que está sem estque.
-6b3. O operador volta para tela inicial.
-
+-
 ```
 **Fluxo de Exceção**
 ```
+6b. Estoque não disponivel
+6b1. A quantidade inserida é maior do que a disponivel no estoque.
+6b2. Sistema informa que está sem estque.
+6b3. O operador cancela a venda.
+
 9c. Falha no pagamento
 9c1. O pagamento falha.
 9c2. O sistema exibe uma mensage de erro.
