@@ -1,4 +1,4 @@
-### _UCU005 – *Autenticação*_
+### _UC005 – *Autenticação*_
 
 | Identificador|UCU005 |
 | --- | --- |
