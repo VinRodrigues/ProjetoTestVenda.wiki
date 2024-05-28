@@ -17,6 +17,7 @@
 
 **Teste Caso de Uso**
 *  [Teste | UC001 - Cadastrar Cliente][TU1]
+*  [Teste | UC003 - Efetuar Venda][TU3]
 
 [home]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki
 [casodeuso]: https://github.com/VinRodrigues/ProjetoTestVenda/wiki/1.-Caso-De-Uso
@@ -30,3 +31,4 @@
 [eq]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Equipe
 [desq]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Descri%C3%A7%C3%A3o
 [TU1]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste%E2%80%90UC001
+[TU3]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Teste-%7C-UC0003
