@@ -28,7 +28,7 @@
 [entidade]: https://github.com/VinRodrigues/ProjetoTestVenda/wiki/4.-Entidade-Relacionamento
 [u1]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/2.-Especifica%C3%A7%C3%A3o-Casos-de-Uso#ucu001--cadastrar-cliente
 [u2]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/2.-Especifica%C3%A7%C3%A3o-Casos-de-Uso#ucu002--cadastrar-produto
-[u3]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/2.-Especifica%C3%A7%C3%A3o-Casos-de-Uso#ucu003--efetuar-venda
+[u3]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UC003-%E2%80%93-Efetuar-Venda
 [u4]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/2.-Especifica%C3%A7%C3%A3o-Casos-de-Uso#ucu004--emiss%C3%A3o-de-relat%C3%B3rio
 [u5]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/2.-Especifica%C3%A7%C3%A3o-Casos-de-Uso#ucu005--autentica%C3%A7%C3%A3o
 [eq]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Equipe
