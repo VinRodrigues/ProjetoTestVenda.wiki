@@ -9,9 +9,9 @@
 ## Tabela de Decisão ##
 | Cenário|Produto | Descrição | Quantidade| Valor | Pos-Condição|
 | --- | --- |---|---|---|---|
-| 1|Valido | Valido | Valido | Valido||
-| 2|Invalido | Valido | Valido | Error: tipo invalido"nome"| |
-| 3|Invalido | Valido | Valido | Error: tipo invalido"nome"| |
+| 1|Valido | Valido | Valido | Valido| Pagina de produtos cadastrados|
+| 2|Invalido | Valido | Valido | Error: "Produto ja cadastrado"| |
+| 3|Valido| Valido | Valido | Error: tipo invalido"nome"| |
 
 ## Teste dos Fluxos ## 
 ****Fluxo Principal****
@@ -23,8 +23,8 @@
 | **Objetos de Teste**| Operações referentes ao cadastramento de produtos no sistema|
 | **Caso de Teste**|Teste de cadastro de um produto|
 | **Pre-Condição**|Operador autenticado no sistema. |
-| **Procedimento**|1.O operador entra na seção de cadastrar cliente; 2. O operador insere as informações do corretas do cliente; 3. Operador salva as informações inseridas.|
-| **Resultado Esperado**|O sistema deve ter registrado o cliente com as informações corretas.|
+| **Procedimento**|1.O operador entra na seção de cadastrar produtos; 2. O operador insere as informações do corretas do produto; 3. Valida as informações inseridas.|
+| **Resultado Esperado**|O sistema deve ter registrado o novo produto com as informações corretas e gerado um código único.|
 
 ****Fluxo de Exceção****
 
@@ -32,18 +32,18 @@
 | --- | --- |
 | **Numero**|002 |
 | **Criticalidade**|Media |
-| **Objetos de Teste**| Operações referentes ao cadastramento de clientes no sistema|
-| **Caso de Teste**|Teste de cadastro de um cliente com nome já existente|
-| **Pre-Condição**|Informações do usuário para entrar no sistema. |
-| **Procedimento**|1.O operador entra na seção de cadastrar cliente; 2. O operador insere as informações do invalidas do cliente; 3. Operador salva as informações inseridas.|
-| **Resultado Esperado**|O sistema deve solicitar uma entrada de um nome válido e interromper a função.|
+| **Objetos de Teste**| Operações referentes ao cadastramento de produtos no sistema|
+| **Caso de Teste**|Teste de cadastro de um produto já existente|
+| **Pre-Condição**|Operador autenticado no sistema. |
+| **Procedimento**|1.O operador entra na seção de cadastrar produtos; 2. O operador insere as informações de um produto ja cadastrado; 3. Valida as informações inseridas.|
+| **Resultado Esperado**|O sistema deve informar que o produto já está cadastrado e cancelar o cadastro do novo produto.|
 
 | Tipo|Informação |
 | --- | --- |
 | **Numero**|003 |
 | **Criticalidade**|Media |
-| **Objetos de Teste**| Operações referentes ao cadastramento de clientes no sistema|
-| **Caso de Teste**|Teste de cadastro de um cliente com nome já existente|
+| **Objetos de Teste**| Operações referentes ao cadastramento de produtos no sistema|
+| **Caso de Teste**|Teste de cadastro de um produto com informações invalidas|
 | **Pre-Condição**|Informações do usuário para entrar no sistema. |
-| **Procedimento**|1.O operador entra na seção de cadastrar cliente; 2. O operador insere as informações do invalidas do cliente; 3. Operador salva as informações inseridas.|
-| **Resultado Esperado**|O sistema deve solicitar uma entrada de um nome válido e interromper a função.|
+| **Procedimento**|O operador entra na seção de cadastrar produtos; 2. O operador insere as informações invalidas; 3. Valida as informações inseridas.|
+| **Resultado Esperado**|O sistema deve informar que os dados são inválidos ou incompletos e exibir mensagens de erro ao lado de cada campo que contém informações incorretas ou ausentes.|
