@@ -29,7 +29,7 @@
 [u1]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UCU001-%E2%80%93-Cadastrar-Cliente
 [u2]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UC002-%E2%80%93-Cadastrar-Produto
 [u3]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UC003-%E2%80%93-Efetuar-Venda
-[u4]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UCU004-%E2%80%93-Emiss%C3%A3o-de-Relat%C3%B3rio
+[u4]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UC004-%E2%80%93-Emiss%C3%A3o-de-Relat%C3%B3rio
 [u5]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/UCU005-%E2%80%93-Autentica%C3%A7%C3%A3o
 [eq]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Equipe
 [desq]:https://github.com/VinRodrigues/ProjetoTestVenda/wiki/Descri%C3%A7%C3%A3o
