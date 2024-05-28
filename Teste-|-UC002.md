@@ -7,11 +7,11 @@
 
 
 ## Tabela de Decisão ##
-| Cenário|Nome | CPF | Data | Pos-Condição|
-| --- | --- |---|---|---|
-| 1|Valido | Valido | Valido | Pos-Condição|
-| 2|Invalido | Valido | Valido | Error: tipo invalido"nome"|
-| 2|Invalido | Valido | Valido | Error: tipo invalido"nome"|
+| Cenário|Produto | Descrição | Quantidade| Valor | Pos-Condição|
+| --- | --- |---|---|---|---|
+| 1|Valido | Valido | Valido | Valido||
+| 2|Invalido | Valido | Valido | Error: tipo invalido"nome"| |
+| 3|Invalido | Valido | Valido | Error: tipo invalido"nome"| |
 
 ## Teste dos Fluxos ## 
 ****Fluxo Principal****
@@ -20,9 +20,9 @@
 | --- | --- |
 | **Numero**|001 |
 | **Criticalidade**|Media |
-| **Objetos de Teste**| Operações referentes ao cadastramento de clientes no sistema|
-| **Caso de Teste**|Teste de cadastro de um cliente|
-| **Pre-Condição**|Informações do usuário para entrar no sistema. |
+| **Objetos de Teste**| Operações referentes ao cadastramento de produtos no sistema|
+| **Caso de Teste**|Teste de cadastro de um produto|
+| **Pre-Condição**|Operador autenticado no sistema. |
 | **Procedimento**|1.O operador entra na seção de cadastrar cliente; 2. O operador insere as informações do corretas do cliente; 3. Operador salva as informações inseridas.|
 | **Resultado Esperado**|O sistema deve ter registrado o cliente com as informações corretas.|
 
