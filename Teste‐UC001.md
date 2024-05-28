@@ -18,9 +18,9 @@
 | --- | --- |
 | **Numero**|001 |
 | **Criticalidade**|Media |
-| **Obejtos de Teste**| Este caso de uso permite que os operadores cadastrem novos clientes no sistema, armazenando suas informações de contato e dados pessoais.|
-| **Caso de Teste**|Médio |
-| **Pre-Condição**|N/D |
+| **Obejtos de Teste**| Operações referentes ao cadastramento de clientes no sistema|
+| **Caso de Teste**|Teste de cadastro de um cliente|
+| **Pre-Condição**|Informações do usuário para entrar no sistema. |
 | **Procedimento**|O operador deve estar autenticado no sistema; O cliente a ser cadastrado ainda não deve estar cadastrado no sistema. |
 | **Pós-Condição**|O cliente é cadastrado no sistema e suas informações estão disponíveis para consulta e edição. |
 | **Resuldado Esperado**|UC005|
