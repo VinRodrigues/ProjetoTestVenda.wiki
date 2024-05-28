@@ -6,10 +6,10 @@
 
 
 ## Tabela de Decisão ##
-| Cenário|Produto | Estoque Disponivel | Valor | Quantidade Correta|Pos-Condição|
-| --- | --- |---|---|---|---|
-| 1|Valido | Valido | Valido | Valido|Pagina de Produtos Vendidos|
-| 2|Valido | Invalido | Valido | Invalido|Erro "quantidade">"estoque"|
+| Cenário|Produto |Cliente| Estoque Disponivel | Valor | Quantidade Correta|Pos-Condição|
+| --- | --- |---|---|---|---|---|
+| 1|Valido | Valido|Valido | Valido | Valido|Pagina de Produtos Vendidos|
+| 2|Valido |Valido| Invalido | Valido | Invalido|Erro "quantidade">"estoque"|
 
 ## Teste dos Fluxos ## 
 ****Fluxo Principal****
@@ -17,9 +17,9 @@
 | Tipo|Informação |
 | --- | --- |
 | **Numero**|001 |
-| **Criticalidade**|Media |
-| **Objetos de Teste**| Operações referentes ao cadastramento de clientes no sistema|
-| **Caso de Teste**|Teste de cadastro de um cliente|
+| **Criticalidade**|Alta |
+| **Objetos de Teste**| Operações referentes ao Venda para clientes no sistema|
+| **Caso de Teste**|Teste de Venda de um produto para um cliente selecionado|
 | **Pre-Condição**|Informações do usuário para entrar no sistema. |
 | **Procedimento**|1.O operador entra na seção de cadastrar cliente; 2. O operador insere as informações do corretas do cliente; 3. Operador salva as informações inseridas.|
 | **Resultado Esperado**|O sistema deve ter registrado o cliente com as informações corretas.|
