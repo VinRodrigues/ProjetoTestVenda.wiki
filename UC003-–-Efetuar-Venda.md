@@ -20,7 +20,8 @@
 4. O operador seleciona os produtos e suas quantidades.
 5. O sistema verifica o estoque dos produtos selecionados.
 6. O sistema calcula o valor total da venda.
-7. O sistema registra a venda.
+7. O sitema calcula o troco.
+8. O sistema registra a venda.
 8. O sistema atualiza o estoque.
 9. O sistema exibe uma mensagem de sucesso
 
