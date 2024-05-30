@@ -15,7 +15,7 @@
 **Fluxo Principal**
 ```
 1. O operador acessa a tela de login do sistema.
-2. O operador informa seu login e senha.
+2. O operador informa seu login, senha e privilegio.
 3. O sistema verifica se o login e a senha informados estão corretos.
 4. Se o login e a senha estiverem corretos, o sistema autentica o operador e concede acesso ao sistema.
 5. O sistema exibe a tela inicial do sistema.
