@@ -73,3 +73,6 @@
 ****Fluxo de Exceção 2****
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/db647b96-129c-4fc8-a654-85c3d5756085)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/fa6712da-6506-4d80-bb71-81c5a30a68b6)
+
