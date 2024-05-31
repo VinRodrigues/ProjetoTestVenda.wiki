@@ -56,11 +56,18 @@
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/79d039a9-6a11-4579-9262-e4f5e1eb74df)
 
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/ecec7f09-6fe9-4d49-9656-6e95a61b6cf5)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/a8da7085-cf78-4507-b6d4-b5739a888292)
 
 
 ****Fluxo de Exceção 1****
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/e1d8814b-c490-435d-8309-9c5889f94109)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/a8d4fe7e-fcc1-4d6a-bc9d-26063878dea2)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/df8ccc46-7fe5-49c8-9d72-aabf277dd5c5)
 
 
 ****Fluxo de Exceção 2****
