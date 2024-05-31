@@ -45,4 +45,10 @@
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/9e3219d2-96f0-4afe-a216-d3b359327a8a)
 
+****Fluxo de Exceção****
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/63e9d819-2a6c-469a-84b5-54d4eac9f9de)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/a091fb5b-6395-4635-8f84-30d32abcf638)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/a9f1718c-7fc7-43d1-9e55-7dd4b1fc2088)
 
