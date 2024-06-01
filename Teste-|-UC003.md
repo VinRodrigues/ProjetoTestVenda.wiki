@@ -54,6 +54,14 @@
 *Não Possui Notificação de venda efetuada.
 
 
-****Fluxo de Exceção 1****
+****Fluxo de Exceção****
 
-****Fluxo de Exceção 2****
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/34b7d27c-c7b5-44ce-ace6-a3ad6cdff789)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/e7b10345-7867-43cf-83a0-4f11a6086dd5)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/df6cdf67-c8fa-4816-abc3-b26137bf0e5f)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/4ca52b85-ff6e-4d91-857e-e114871a68f6)
+
+*não possui Notificação de sem estoque.
