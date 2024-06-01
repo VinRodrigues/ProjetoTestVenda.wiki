@@ -36,4 +36,9 @@
 4c2. O sistema pede para entrar com a senha novamente.
 4c3. O funcionario insere a senha novamente.
 4c4. Volta para o fluxo principal.
+
+4d. Privilégio Incorreto
+4d1. O sistema mostra que a o usuario não tem esse privilégio.
+4d2. O sistema pede para mudar o privilégio.
+4d3. O funcionario troca o privilégio e tenta novamente.
 ```
