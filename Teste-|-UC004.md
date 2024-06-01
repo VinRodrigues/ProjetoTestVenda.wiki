@@ -48,9 +48,19 @@
 
 ****Fluxo de Exceção****
 
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/d31e67fc-0123-4e8f-92a6-8caa1a650194)
+
+
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/d11e178b-5e88-4bd4-bc29-f1ad0f96d690)
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/71f10f86-a3da-487d-9c92-0ae29924a1f8)
+
+
+***
+
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/6eb1f34e-b212-4072-b5b3-d6aa3949630d)
+
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/d11e178b-5e88-4bd4-bc29-f1ad0f96d690)
 
