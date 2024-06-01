@@ -13,7 +13,7 @@
 *  [Especificação | UC002 - Cadastrar Produto][u2]
 *  [Especificação | UC003 - Efetuar Venda][u3]
 *  [Especificação | UC004 - Emissão de Relátorio][u4]
-*  [Especificação | UC005 - Autênticação][u5]
+*  [Especificação | UC005 - Autenticação][u5]
 
 **Teste Caso de Uso**
 *  [Teste | UC001 - Cadastrar Cliente][TU1]
