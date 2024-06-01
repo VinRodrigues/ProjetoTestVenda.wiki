@@ -35,3 +35,23 @@
 | **Pre-Condição**|Operador autenticado no sistema |
 | **Procedimento**|1.O operador que não possui autorização necessária acessa o sistema; 2. O operador tenta gerar um relatório.|
 | **Resultado Esperado**|O sistema deve emitir uma mensagem de erro "Acesso não autorizado".|
+
+## Teste das Telas## 
+
+****Fluxo Principal****
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/d11e178b-5e88-4bd4-bc29-f1ad0f96d690)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/71f10f86-a3da-487d-9c92-0ae29924a1f8)
+
+
+
+****Fluxo de Exceção****
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/d11e178b-5e88-4bd4-bc29-f1ad0f96d690)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/71f10f86-a3da-487d-9c92-0ae29924a1f8)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/d11e178b-5e88-4bd4-bc29-f1ad0f96d690)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/71f10f86-a3da-487d-9c92-0ae29924a1f8)
