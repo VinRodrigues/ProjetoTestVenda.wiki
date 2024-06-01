@@ -21,7 +21,7 @@
 | **Objetos de Teste**| Operações referentes a geração de relatórios de dados relevantes |
 | **Caso de Teste**|Teste de geração de relatório|
 | **Pre-Condição**|Operador autenticado no sistema |
-| **Procedimento**|1.O operador entra na seção de geração de relatórios; 2. O operador define os filtros e parâmetros (atualizar com os parâmetros que a gente usar); 3. Operador visualiza o relatório na tela|
+| **Procedimento**|1.O operador entra na seção de geração de relatórios; 2. O operador define os filtros e parâmetros; 3. Operador visualiza o relatório na tela|
 | **Resultado Esperado**|O sistema deve ter gerado e mostrado o relatório com os filtros e parâmetros definidos corretamente.|
 
 ****Fluxo de Exceção****
