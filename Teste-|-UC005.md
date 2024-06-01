@@ -64,7 +64,7 @@
 | **Procedimento**|1.O operador entra na seção de login; 2. O operador insere um login correto e uma senha correta; 3. O operador coloca um privilégio maior que o dele.|
 | **Resultado Esperado**|O sistema deve solicitar uma entrada de um login condisente com o privilégio dele.|
 
-## Teste dos Fluxos ## 
+## Teste das Telas ## 
 
 ****Fluxo Principal****
 
@@ -75,6 +75,9 @@
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/ce804510-bfa0-47bb-9c8f-c7272f8934fa)
 
 
+***
+
+
 ****Fluxo Alternativo A****
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/ddfa63d2-bbee-4053-9b78-1c937e549762)
@@ -82,12 +85,17 @@
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/0ef195ac-2e29-4298-b1ef-1ed9427eb562)
 
 
+***
+
 
 ****Fluxo Alternativo B****
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/dcbdfb9e-5996-4bcf-a9a3-0ef3bc6c54bb)
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/98648fff-badb-41fc-b15f-bbfd34d0a4ff)
+
+
+***
 
 
 ****Fluxo Alternativo C****
