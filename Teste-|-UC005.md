@@ -70,18 +70,30 @@
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/1ade72e8-4e7a-4c9a-942c-ad2e7d091b5e)
 
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/9b96b2e9-a20e-4711-b2f1-a683ca1ca7e9)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/ce804510-bfa0-47bb-9c8f-c7272f8934fa)
 
 
 ****Fluxo Alternativo A****
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/ddfa63d2-bbee-4053-9b78-1c937e549762)
 
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/0ef195ac-2e29-4298-b1ef-1ed9427eb562)
+
+
 
 ****Fluxo Alternativo B****
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/dcbdfb9e-5996-4bcf-a9a3-0ef3bc6c54bb)
 
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/98648fff-badb-41fc-b15f-bbfd34d0a4ff)
+
 
 ****Fluxo Alternativo C****
 
 ![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/3dbff9cc-4cbf-44fc-9a19-a99170a1fa14)
+
+![image](https://github.com/VinRodrigues/ProjetoTestVenda/assets/99925877/c922b034-53fe-47e2-af87-b2a8f0a40358)
+
+* Mesmo tipo de erro para todos os casos
