@@ -8,12 +8,17 @@
 
 
 ## Tabela de Decisão ##
-| Cenário|Login| Senha|Privilégio| Pos-Condição|
-| --- | --- |---|---|---|
-| 1|Valido | Valido |Valido  |Pagina inicial|
-| 2|Valido| Invalido|Valido  |Error: tipo invalido"senha"|
-| 3|Invalido | Valido |Valido  |Error: tipo invalido"login"|
-| 4|Valido | Valido | Invalido |Error: tipo invalido"privilégio"|
+|   Id Cenario             | 1                          | 2                            | 3                           | 4                                  |
+| ---            | ---                        | ---                          | ---                         | ---                                |
+| Login          | Valido                     | Valido                       | Invalido                    | Valido                             |
+| Senha          | Valido                     | Invalido                     | Valido                      | Valido                             |
+| Privilégio     | Valido                     | Valido                       | Valido                      | Invalido                           |
+| Pos-Condição   | Pagina inicial             | Error: tipo invalido"senha"  | Error: tipo invalido"login" | Error: tipo invalido"privilégio"   |
+
+
+
+
+
 
 ## Teste dos Fluxos ## 
 ****Fluxo Principal****
