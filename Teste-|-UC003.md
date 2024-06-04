@@ -6,10 +6,19 @@
 
 
 ## Tabela de Decisão ##
-| Cenário|Produto |Cliente| Estoque Disponivel | Valor | Quantidade Correta|Pos-Condição|
-| --- | --- |---|---|---|---|---|
-| 1|Valido | Valido|Valido | Valido | Valido|Pagina de Produtos Vendidos|
-| 2|Valido |Valido| Invalido | Valido | Invalido|Erro "quantidade">"estoque"|
+|      Id Cenario              | 1                          | 2                             |
+| ---                | ---                        | ---                           |
+| Produto            | Valido                     | Valido                        |
+| Cliente            | Valido                     | Valido                        |
+| Estoque Disponivel | Valido                     | Invalido                      |
+| Valor              | Valido                     | Valido                        |
+| Quantidade Correta | Valido                     | Invalido                      |
+| Pos-Condição       | Pagina de Produtos Vendidos| Erro "quantidade">"estoque"   |
+
+
+
+
+
 
 ## Teste dos Fluxos ## 
 ****Fluxo Principal****
