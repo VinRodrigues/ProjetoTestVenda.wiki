@@ -6,10 +6,11 @@
 
 
 ## Tabela de Decisão ##
-| Cenário|Login| Privilégio| Pós-Condição |
-| --- | --- |---|---|
-| 1|Valido | Valido | |
-| 2|Valido| Inválido| error:"Acesso não autorizado"| |
+|   Id Cenario             | 1                              | 2                                 |
+| ---            | ---                            | ---                               |
+| Login          | Valido                         | Valido                            |
+| Privilégio     | Valido                         | Inválido                          |
+| Pós-Condição   |               Pagina de Relatorios                | error:"Acesso não autorizado"     |
 
 ## Teste dos Fluxos ## 
 ****Fluxo Principal****
