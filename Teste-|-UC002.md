@@ -7,11 +7,12 @@
 
 
 ## Tabela de Decisão ##
-| Cenário| Descrição | Quantidade| Valor | Pos-Condição|
-| --- | --- |---|---|---|
-| 1|Valido | Valido | Valido| Pagina de produtos cadastrados|
-| 2|Invalido | Valido |Valido|Error: "Produto ja cadastrado" |
-| 3|Invalido | Invalido | Invalido| Error: Informações Invalidas|
+|       Id Cenario         | 1                            | 2                              | 3                           |
+| ---            | ---                          | ---                            | ---                         |
+| Descrição      | Valido                       | Invalido                       | Invalido                    |
+| Quantidade     | Valido                       | Valido                         | Invalido                    |
+| Valor          | Valido                       | Valido                         | Invalido                    |
+| Pos-Condição   | Pagina de produtos cadastrados| Error: "Produto ja cadastrado" | Error: Informações Invalidas|
 
 ## Teste dos Fluxos ## 
 ****Fluxo Principal****
