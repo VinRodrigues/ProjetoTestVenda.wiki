@@ -6,10 +6,13 @@
 
 
 ## Tabela de Decisão ##
-| Cenário|Nome | CPF | Data | Pos-Condição|
-| --- | --- |---|---|---|
-| 1|Valido | Valido | Valido | Pagina dos Clientes|
-| 2|Invalido | Valido | Valido | Error: tipo invalido"nome"|
+|      Id Cenario          | 1                     | 2                               |
+| ---            | ---                   | ---                             |
+| Nome           | Valido                | Invalido                        |
+| CPF            | Valido                | Valido                          |
+| Data           | Valido                | Valido                          |
+| Pos-Condição   | Pagina dos Clientes   | Error: tipo invalido"nome"      |
+
 
 ## Teste dos Fluxos ## 
 ****Fluxo Principal****
